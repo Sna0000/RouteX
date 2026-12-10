@@ -1,0 +1,19 @@
+.signup-card {
+  width: min(100%, 48rem);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 1rem;
+}
+
+.form-grid > div {
+  min-width: 0;
+}
+
+@media (max-width: 38rem) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

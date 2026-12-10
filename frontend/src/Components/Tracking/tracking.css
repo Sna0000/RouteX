@@ -1,0 +1,269 @@
+.page-container {
+  width: 100%;
+  color: white;
+}
+
+.page-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.page-heading h1 {
+  margin: 0 0 .35rem;
+  font-size: 1.5rem;
+}
+
+.page-heading p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.live-badge {
+  padding: .4rem .75rem;
+  border-radius: 2rem;
+  color: #7ee2ad;
+  background: #17372f;
+  font-size: .72rem;
+}
+
+.tracking-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.live-map {
+  position: relative;
+  min-height: 24rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: #172442;
+}
+
+.leaflet-map {
+  width: 100%;
+  min-height: 24rem;
+}
+
+.map-message {
+  position: absolute;
+  z-index: 500;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  margin: 0;
+  padding: .65rem .8rem;
+  border-radius: .45rem;
+  color: white;
+  background: rgba(8, 13, 36, .9);
+  font-size: .78rem;
+  text-align: center;
+}
+
+.demo-map {
+  position: relative;
+  min-height: 24rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background-color: #172442;
+  background-image: linear-gradient(35deg, transparent 46%, #253962 47%, #253962 50%, transparent 51%), linear-gradient(125deg, transparent 46%, #253962 47%, #253962 50%, transparent 51%);
+  background-size: 9rem 8rem;
+}
+
+.demo-map > p {
+  position: absolute;
+  right: 1rem;
+  bottom: .8rem;
+  margin: 0;
+  padding: .45rem .7rem;
+  border-radius: .4rem;
+  color: var(--muted);
+  background: #080d24;
+  font-size: .72rem;
+}
+
+.map-road {
+  position: absolute;
+  height: .65rem;
+  border-radius: 1rem;
+  background: #6680ad;
+}
+
+.road-one {
+  top: 48%;
+  left: -5%;
+  width: 110%;
+  transform: rotate(-10deg);
+}
+
+.road-two {
+  top: -10%;
+  left: 58%;
+  width: .65rem;
+  height: 120%;
+  transform: rotate(18deg);
+}
+
+.map-stop,
+.bus-marker {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border: .18rem solid white;
+  border-radius: 50%;
+  color: #080d24;
+  background: var(--cyan);
+  font-size: .65rem;
+  font-weight: 700;
+}
+
+.map-stop {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+.stop-one { top: 20%; left: 15%; }
+.stop-two { top: 35%; left: 42%; }
+.stop-three { top: 52%; left: 65%; }
+.stop-four { top: 70%; right: 10%; }
+
+.bus-marker {
+  top: 46%;
+  left: 55%;
+  width: 3.2rem;
+  height: 2.2rem;
+  border-radius: .5rem;
+  background: #ffd166;
+}
+
+.tracking-info,
+.route-card {
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--card);
+}
+
+.tracking-info h2,
+.route-card h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.tracking-info p {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: .8rem 0;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.tracking-info strong {
+  color: white;
+  text-align: right;
+}
+
+.tracking-info .green-text {
+  color: #7ee2ad;
+}
+
+.tracking-info button {
+  width: 100%;
+  margin-top: .8rem;
+  padding: .75rem;
+  border: 0;
+  border-radius: .5rem;
+  color: white;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+.tracking-info .location-result {
+  display: block;
+  padding: .7rem;
+  border-radius: .45rem;
+  color: #7ee2ad;
+  background: #17372f;
+}
+
+.route-card {
+  margin-top: 1rem;
+}
+
+.route-card > p {
+  color: var(--muted);
+}
+
+.stop-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .6rem;
+  margin-top: 1rem;
+}
+
+.route-stop {
+  display: flex;
+  gap: .6rem;
+  padding: .7rem;
+  border-radius: .55rem;
+  background: var(--secondary);
+}
+
+.route-stop > span {
+  width: .65rem;
+  height: .65rem;
+  margin-top: .2rem;
+  border-radius: 50%;
+  background: #7485aa;
+}
+
+.route-stop > span.passed {
+  background: #7ee2ad;
+}
+
+.route-stop > span.current {
+  background: var(--cyan);
+}
+
+.route-stop div {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.route-stop strong {
+  font-size: .78rem;
+}
+
+.route-stop small {
+  color: var(--muted);
+}
+
+@media (max-width: 55rem) {
+  .tracking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stop-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 35rem) {
+  .stop-list {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-map {
+    min-height: 19rem;
+  }
+}

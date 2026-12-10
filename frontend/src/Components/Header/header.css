@@ -1,0 +1,108 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.5rem;
+  padding: 0 7%;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  background: rgba(8, 13, 36, .96);
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: white;
+  text-decoration: none;
+}
+
+.site-logo > span {
+  display: grid;
+  width: 2.3rem;
+  height: 2.3rem;
+  place-items: center;
+  border-radius: .65rem;
+  background: var(--primary);
+  font-weight: 700;
+}
+
+.site-logo div {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-logo strong {
+  font-size: 1.1rem;
+}
+
+.site-logo small {
+  color: var(--muted);
+  font-size: .63rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .86rem;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  color: var(--cyan);
+}
+
+.site-nav .nav-signup {
+  padding: .65rem 1rem;
+  border-radius: .5rem;
+  color: white;
+  background: var(--primary);
+}
+
+.menu-toggle {
+  display: none;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  color: white;
+  background: var(--card);
+  padding: .55rem .8rem;
+}
+
+@media (max-width: 42rem) {
+  .site-header {
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 4.5rem;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: .2rem;
+    padding: 1rem 5%;
+    background: var(--card);
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: .7rem;
+  }
+}

@@ -1,0 +1,94 @@
+.profile-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--card);
+}
+
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-identity > span {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.profile-identity h2 {
+  margin: 0 0 .25rem;
+  font-size: 1.15rem;
+}
+
+.profile-identity p {
+  margin: 0;
+  color: var(--muted);
+  text-transform: capitalize;
+}
+
+.profile-card form > h2 {
+  margin: 1.2rem 0;
+  font-size: 1rem;
+}
+
+.profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.profile-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+.profile-fields input {
+  width: 100%;
+  padding: .75rem;
+  border: 1px solid var(--border);
+  border-radius: .45rem;
+  color: white;
+  background: #080d24;
+}
+
+.profile-fields input:disabled {
+  color: #9ba8ca;
+  background: #172442;
+}
+
+.profile-message {
+  padding: .75rem;
+  border-radius: .45rem;
+  color: #7ee2ad;
+  background: #17372f;
+  font-size: .82rem;
+}
+
+.save-profile {
+  margin-top: 1.2rem;
+  padding: .75rem 1.1rem;
+  border: 0;
+  border-radius: .45rem;
+  color: white;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+@media (max-width: 42rem) {
+  .profile-fields {
+    grid-template-columns: 1fr;
+  }
+}
